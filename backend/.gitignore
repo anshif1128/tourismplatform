@@ -1,0 +1,10 @@
+*.pyc
+__pycache__/
+*.db
+*.sqlite
+.env
+venv/
+ENV/
+instance/
+.webassets-cache
+uploads/
